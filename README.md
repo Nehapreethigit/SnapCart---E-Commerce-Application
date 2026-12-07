@@ -511,8 +511,8 @@ http://localhost:8080
 
 # Author
 
-**Piyush Prajapati**
+**Neha K**
 
-* GitHub: [https://github.com/prajapatpiyush](https://github.com/prajapatpiyush)
+* GitHub: [https://github.com/Nehapreethigit/SnapCart---E-Commerce-Application]
 * Project Repository: [https://github.com/prajapatpiyush/ecommerce-fullstack](https://github.com/prajapatpiyush/ecommerce-fullstack)
 * Project URL: [https://ecommerce-fullstack-dz04.onrender.com](https://ecommerce-fullstack-dz04.onrender.com)
