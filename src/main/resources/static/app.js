@@ -1,4 +1,4 @@
-const API = "https://ecommerce-fullstack-dz04.onrender.com";
+const API = "";
 
 window.onload = function() {
     const path = window.location.pathname;
