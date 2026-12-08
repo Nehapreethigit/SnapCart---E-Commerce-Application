@@ -511,7 +511,7 @@ http://localhost:8080
 
 # Author
 
-**Piyush Prajapati**
+**Neha**
 
 * GitHub: [https://github.com/prajapatpiyush](https://github.com/prajapatpiyush)
 * Project Repository: [https://github.com/prajapatpiyush/ecommerce-fullstack](https://github.com/prajapatpiyush/ecommerce-fullstack)
