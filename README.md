@@ -513,6 +513,6 @@ http://localhost:8080
 
 **Neha**
 
-* GitHub: [https://github.com/prajapatpiyush](https://github.com/prajapatpiyush)
-* Project Repository: [https://github.com/prajapatpiyush/ecommerce-fullstack](https://github.com/prajapatpiyush/ecommerce-fullstack)
-* Project URL: [https://ecommerce-fullstack-dz04.onrender.com](https://ecommerce-fullstack-dz04.onrender.com)
+* GitHub: [https://github.com/Nehapreethigit](https://github.com/Nehapreethigit)
+* Project Repository: [https://github.com/Nehapreethigit/SnapCart---E-Commerce-Application](https://github.com/Nehapreethigit/SnapCart---E-Commerce-Application)
+
